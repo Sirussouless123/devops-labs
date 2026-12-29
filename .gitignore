@@ -1,0 +1,37 @@
+# Fichiers à ne jamais envoyer sur GitHub (Git les ignore)
+
+# Secrets : mots de passe, clés, tokens
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Machines virtuelles et images disque (trop lourdes)
+*.vdi
+*.vmdk
+*.qcow2
+*.iso
+.vagrant/
+
+# Terraform (phase 4)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Journaux et sauvegardes de test
+*.log
+backups/
