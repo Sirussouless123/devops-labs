@@ -27,7 +27,7 @@ Ce mémo explique les termes de Git et de GitHub avec des mots simples. Pour pra
 ```bash
 git config --global user.name "Ton Nom"
 git config --global user.email "l-adresse-de-ton-compte-github"
-git clone https://github.com/Sirussouless123/devops-labs.git
+git clone https://github.com/chabi-doncossy/devops-labs.git
 cd devops-labs
 ```
 

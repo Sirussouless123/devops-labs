@@ -4,6 +4,12 @@ Mes labs pour devenir **DevOps / Ingénieur Cloud**, en partant d'un profil **r�
 
 M1 Cloud et Réseaux à l'ISTIC (Université de Rennes). Objectifs : un stage de M1 à partir du **10 mai 2027**, puis une alternance de M2 en **septembre 2027**.
 
+
+## Structure du dépôt et tutorat
+
+Pour la mise en place du cadre, des structures, des memos, des issues etc.., je me fais aider de Claude qui me sert aussi de tuteur. 
+
+
 ## Avancement
 
 | Phase | Thème | Période visée | État |
