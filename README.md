@@ -7,7 +7,7 @@ M1 Cloud et Réseaux à l'ISTIC (Université de Rennes). Objectifs : un stage de
 
 ## Structure du dépôt et tutorat
 
-Pour la mise en place du cadre, des structures, des memos, des issues etc.., je me fais aider de Claude qui me sert aussi de tuteur. 
+Pour la mise en place du cadre, des structures, des memos, des issues etc.., je me fais aider de Claude qui me sert aussi de tuteur. Les labs sont réalisés et documentés par moi. 
 
 
 ## Avancement
